@@ -1,0 +1,9 @@
+sources:
+  gloomhaven-secretariat:
+    path: references/gloomhaven-secretariat
+    version: null
+    populated: false
+  worldhaven:
+    path: references/worldhaven
+    version: null
+    populated: false

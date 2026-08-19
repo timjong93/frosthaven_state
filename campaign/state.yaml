@@ -1,0 +1,64 @@
+campaign:
+  name: null
+  week: null
+  prosperity: null
+  morale: null
+  defense: null
+  outpost_attack: null
+  seasons: null
+
+scenarios:
+  completed:
+    values: []
+    complete: false
+  unlocked:
+    values: []
+    complete: false
+  available:
+    values: []
+    complete: false
+  failed:
+    values: []
+    complete: false
+  blocked:
+    values: []
+    complete: false
+
+characters:
+  values: []
+  complete: false
+
+personal_quests:
+  values: []
+  complete: false
+
+items:
+  available:
+    values: []
+    complete: false
+  owned:
+    values: []
+    complete: false
+
+buildings:
+  built:
+    values: []
+    complete: false
+  unlocked:
+    values: []
+    complete: false
+
+pets:
+  unlocked:
+    values: []
+    complete: false
+
+resources:
+  lumber: null
+  metal: null
+  hide: null
+  herbs: null
+
+unlocks:
+  values: []
+  complete: false
