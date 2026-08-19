@@ -1,9 +1,9 @@
 sources:
   gloomhaven-secretariat:
-    path: references/gloomhaven-secretariat
-    version: null
-    populated: false
+    repository: https://github.com/Lurkars/gloomhavensecretariat
+    commit: null
+    updated_at: null
   worldhaven:
-    path: references/worldhaven
-    version: null
-    populated: false
+    repository: https://github.com/any2cards/worldhaven
+    commit: null
+    updated_at: null
