@@ -1,11 +1,9 @@
 campaign:
-  name: null
   week: null
+  season: null
   prosperity: null
   morale: null
   defense: null
-  outpost_attack: null
-  seasons: null
 
 scenarios:
   completed:
@@ -14,36 +12,20 @@ scenarios:
   unlocked:
     values: []
     complete: false
-  available:
-    values: []
-    complete: false
-  failed:
-    values: []
-    complete: false
   blocked:
     values: []
     complete: false
 
-characters:
-  values: []
-  complete: false
-
-personal_quests:
-  values: []
-  complete: false
-
-items:
-  available:
-    values: []
-    complete: false
-  owned:
+treasures:
+  obtained:
     values: []
     complete: false
 
 buildings:
-  built:
-    values: []
-    complete: false
+  values: {}
+  complete: false
+
+classes:
   unlocked:
     values: []
     complete: false
@@ -53,12 +35,28 @@ pets:
     values: []
     complete: false
 
-resources:
-  lumber: null
-  metal: null
-  hide: null
-  herbs: null
+achievements:
+  campaign:
+    values: []
+    complete: false
+  party:
+    values: []
+    complete: false
 
-unlocks:
-  values: []
+items:
+  unlocked:
+    values: []
+    complete: false
+  blueprints:
+    values: []
+    complete: false
+
+events:
+  known: {}
   complete: false
+
+resources:
+  values: {}
+  complete: false
+
+notes: []
