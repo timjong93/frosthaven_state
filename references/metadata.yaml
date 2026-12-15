@@ -1,9 +1,15 @@
 sources:
   gloomhaven-secretariat:
     repository: https://github.com/Lurkars/gloomhavensecretariat
-    commit: null
-    updated_at: null
+    sparse_paths:
+    - data/fh
+    commit: 590201f4004fb6e05b02c11d0de339fe416b877e
+    updated_at: '2026-12-15'
+    notes: Primary structured data (scenarios, sections, buildings, items, pets, personal
+      quests, events, labels). Not committed; recreate with `fh.py refs init` (checks
+      out the commit above).
   worldhaven:
     repository: https://github.com/any2cards/worldhaven
-    commit: null
-    updated_at: null
+    status: not used
+    notes: Card-image index (JS) across games, no structured rules data. Only clone
+      (sparse) if card images are wanted.

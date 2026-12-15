@@ -1,18 +1,84 @@
+# Frosthaven campaign state (schema v2). See the frosthaven-campaign skill.
+# Conventions: null = unknown scalar. Collections are {values, complete};
+# complete: true means the list is known to be exhaustive.
+# IDs follow Gloomhaven Secretariat data (fh.py find <name> to look one up).
+schema_version: 2
+
 campaign:
-  week: null
-  season: null
-  prosperity: null
-  morale: null
-  defense: null
+  tracking_started: 2026-12-15
+  players:
+    values: []
+    complete: false
+
+calendar:
+  week: null          # number of weeks already crossed off (0 = before week 1)
+  sections: {}        # week number -> [section numbers written in that calendar box]
+  complete: false
+
+outpost:
+  prosperity_checkmarks: null
+  prosperity_level: null   # only if checkmarks unknown; fh.py derives level from checkmarks
+  morale: null             # 0-20
+  total_defense: null
+  soldiers: null
+  inspiration: null
+  town_guard_perk_checkmarks: null
+  town_guard_perks:
+    values: []
+    complete: false
+
+resources:            # collective (Frosthaven supply); character-owned go in character files
+  values:
+    lumber: null
+    metal: null
+    hide: null
+    arrowvine: null
+    axenut: null
+    corpsecap: null
+    flamefruit: null
+    rockroot: null
+    snowthistle: null
+  complete: false
+
+buildings:            # id -> {level, status: normal|damaged|wrecked}; boat/sled/climbing-gear live here too
+  values: {}
+  complete: false
+
+campaign_stickers:    # e.g. into-the-forest, shard-seeker (repeat an entry when stacked, e.g. coral-shard)
+  values: []
+  complete: false
 
 scenarios:
   completed:
     values: []
     complete: false
-  unlocked:
+  unlocked:           # stickers on the map / flowchart, completed or not
     values: []
     complete: false
-  blocked:
+  blocked:            # crossed out on the map
+    values: []
+    complete: false
+
+sections_read:        # conclusion/event/calendar sections read (drive unlocks, blocks and spoiler boundary)
+  values: []
+  complete: false
+
+classes:
+  unlocked:           # non-starting classes by symbol id (snowflake, shards, trap, ...)
+    values: []
+    complete: false
+  retirements: null   # total retired characters
+
+items:
+  unlocked:           # item numbers available beyond building stock (from rewards/blueprints/designs)
+    values: []
+    complete: false
+  blueprints:
+    values: []
+    complete: false
+
+pets:
+  captured:           # pet card ids (fh-01 ...)
     values: []
     complete: false
 
@@ -21,42 +87,18 @@ treasures:
     values: []
     complete: false
 
-buildings:
-  values: {}
+events:               # per deck: cards added/removed vs. the starting deck
+  summer-outpost: {added: [], removed: []}
+  winter-outpost: {added: [], removed: []}
+  summer-road: {added: [], removed: []}
+  winter-road: {added: [], removed: []}
+  boat: {added: [], removed: []}
   complete: false
 
-classes:
-  unlocked:
-    values: []
-    complete: false
-
-pets:
-  unlocked:
-    values: []
-    complete: false
-
-achievements:
-  campaign:
-    values: []
-    complete: false
-  party:
-    values: []
-    complete: false
-
-items:
-  unlocked:
-    values: []
-    complete: false
-  blueprints:
-    values: []
-    complete: false
-
-events:
-  known: {}
-  complete: false
-
-resources:
-  values: {}
-  complete: false
+known_content:        # things the user explicitly said they already know (spoiler allow-list)
+  scenarios: []
+  items: []
+  classes: []
+  other: []
 
 notes: []

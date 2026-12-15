@@ -1,0 +1,25 @@
+# Copy to <character-name>.yaml (kebab-case). null = unknown.
+name: null
+player: null
+class:
+  id: null            # GHS id: banner-spear, blinkblade, boneshaper, deathwalker, drifter, geminate, or symbol id when unlocked
+status: active        # active | retired
+level: null
+xp: null
+gold: null
+checkmarks: null      # battle-goal checkmarks towards the next perk (3 = 1 perk)
+perks:
+  values: []          # perk descriptions or numbers as on the character sheet
+  complete: false
+masteries:
+  values: []
+  complete: false
+resources: {}         # personal lumber/metal/hide/herbs
+items:
+  values: []          # item numbers
+  complete: false
+personal_quest:
+  id: null            # card number, e.g. 581
+  progress: null      # free text or counter
+enhancements: []
+notes: []

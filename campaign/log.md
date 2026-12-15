@@ -1,12 +1,20 @@
 # Campaign log
 
-Chronological history of the campaign. Append entries as events happen.
+Chronological record of what is known to have happened. Never invent dates,
+weeks, order or rewards. Newest entries at the bottom of each part.
 
-Format:
+# Reconstructed history (before tracking started 2026-12-15)
 
-- **Week/Session:** ...
-- **Date:** ...
-- **What happened:** ...
-- **Who:** ...
+(nothing recorded yet)
 
-(empty)
+# Tracked sessions
+
+<!-- Entry format:
+## Session YYYY-MM-DD (week N, season)
+- Scenario X "Name": success/fail, players/characters
+- Rewards: ...
+- Sections read: ...
+- Unlocked / blocked: ...
+- Outpost phase: event, building operations, construction, ...
+- Character changes: level-ups, perks, retirements, new characters
+-->

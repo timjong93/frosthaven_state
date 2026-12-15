@@ -1,0 +1,4 @@
+# Re-clonable reference checkouts (pinned via references/metadata.yaml)
+references/gloomhaven-secretariat/
+references/worldhaven/
+__pycache__/

@@ -1,5 +1,13 @@
-# Notes
+# Campaign notes
 
-Free-form notes: house rules, reminders, conjectures, player decisions.
+## Players & party
+(who plays which character)
 
-(empty)
+## House rules
+(none recorded)
+
+## Goals & plans
+(things the party wants to build, unlock or play next)
+
+## Open questions / verify next session
+(none)
