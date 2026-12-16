@@ -34,3 +34,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - 60 recorded as unlocked (confirmed by user; full requirements not yet met). Dark-green dots (36, 44, 116) confirmed completed.
 - Correction: card at H6 is 17 (Haunted Vault), not 27. 27 is not unlocked yet.
 - Buildings 2026-12-16: hunting-lodge 3, mining-camp 3, logging-camp 2, inn 3, garden 3, craftsman 7, alchemist 3, trading-post 3, temple 2, enhancer 3, tavern 3, library 1, workshop 1 (+boat, sled, climbing-gear), carpenter 1, stables 3, town-hall 3, barracks 4; all undamaged. Walls not yet recorded.
+- 4 of 5 walls built (user: "all except E"; letter does not match GHS wall ids J-N, to confirm). All 7 map sheets processed; scenario lists marked complete.
