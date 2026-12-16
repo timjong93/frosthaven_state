@@ -50,10 +50,10 @@ campaign_stickers:    # e.g. into-the-forest, shard-seeker (repeat an entry when
 
 scenarios:
   completed:
-    values: [0, 1, 2, "4B", 5, 9, 10, 18, 28, 38, 45, 46, 52, 55]   # green dots on map photo 2026-12-16
+    values: [0, 1, 2, "4B", 5, 9, 10, 18, 28, 38, 45, 46, 52, 55, 112, 114, 115, 116]   # green dots on map photo 2026-12-16
     complete: false
   unlocked:           # stickers on the map / flowchart, completed or not
-    values: [0, 1, 2, "4B", 5, 9, 10, 18, 27, 28, 38, 45, 46, 52, 55]   # 27 = card at H6 (unconfirmed)
+    values: [0, 1, 2, "4B", 5, 9, 10, 18, 27, 28, 38, 45, 46, 52, 55, 111, 112, 114, 115, 116, 122, 128, 132, 136]   # 27 = card at H6 (unconfirmed)
     complete: false
   blocked:            # crossed out on the map
     values: [3, 29]   # red X on map
