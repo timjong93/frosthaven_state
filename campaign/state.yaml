@@ -19,7 +19,7 @@ outpost:
   prosperity_checkmarks: null
   prosperity_level: 6   # only if checkmarks unknown; fh.py derives level from checkmarks
   morale: 20               # 0-20
-  total_defense: 35
+  total_defense: 40
   soldiers: null
   inspiration: 5
   town_guard_perk_checkmarks: null
@@ -67,10 +67,10 @@ buildings:            # id -> {level, status: normal|damaged|wrecked}; boat/sled
     boat: {level: 1, status: normal}
     sled: {level: 1, status: normal}
     climbing-gear: {level: 1, status: normal}
-  complete: true    # all 5 walls built per user (2026-12-16); NOTE sheet total defense 35 = 15 + 4 walls -> mismatch with 5 walls (expected 40), to confirm
+  complete: true    # all 5 walls built per user (2026-12-16); total defense 15+25=40 (sheet showed 35, out of date)
 
 campaign_stickers:    # e.g. into-the-forest, shard-seeker (repeat an entry when stacked, e.g. coral-shard)
-  values: [firepepper, friend-of-the-frostspeakers, shard-seeker, into-the-forest, charged-core, unfettered-deactivated, coral-shard, coral-shard, coral-shard, coral-shard, coral-shard, brummix-trail]  # coral-shard x5 = the 5 scenario rewards (7,14,34,42,54); unfettered-deactivated = reward of 58; brummix-trail = blue footstep sticker (4 steps seen; GHS brummix needs 5), unconfirmed
+  values: [firepepper, friend-of-the-frostspeakers, shard-seeker, into-the-forest, charged-core, unfettered-deactivated, coral-shard, coral-shard, coral-shard, coral-shard, coral-shard, brummix]  # coral-shard x5 = the 5 scenario rewards (7,14,34,42,54); unfettered-deactivated = reward of 58; brummix = blue footstep sticker, user-confirmed, 4 footsteps (GHS brummix needs 5)
   complete: false
 
 scenarios:
@@ -95,9 +95,9 @@ classes:
   retirements: 11   # total retired characters
 
 items:
-  unlocked:           # item numbers available beyond building stock (from rewards/blueprints/designs)
-    values: [0, 1, 2, "4B", 5, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 26, 28, 32, 33, 34, 36, 38, 42, 44, 45, 46, 50, 52, 54, 55, 58, 65, 66, 67, 68, 69, 70, 71, 72, 73, "74B", 75, 77, 78, 90, 91, 99, 100, 101, 102, 103, 107, 108, 109, 110, 111, 112, 114, 115, 116, 122, 128, 132, 136]
-    complete: false
+  unlocked:           # item numbers available beyond building stock (craftable/available per user 2026-12-16: 1-40, 51, 60, 62-64, 72-75, 81-119)
+    values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 51, 60, 62, 63, 64, 72, 73, 74, 75, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119]
+    complete: true
   blueprints:
     values: []
     complete: false
@@ -132,6 +132,6 @@ notes:
   - "Soldiers and collective resources are tracked on paper only; do not ask for them."
   - "Currently playing (2026-12-16): drill, prism, shackles classes (correction: shards is NOT unlocked)."
   - "Retired rows (user 2026-12-16): row 4 = Sunkeeper (a Gloomhaven class, level 3); rows 6 and 11 = coral class (Crashing Tide, levels 5 and 7)."
-  - "Blue 4-star sticker = a trail of footsteps (user). Likely campaign sticker brummix (needs 5 steps per GHS data; 4 visible) - unconfirmed."
+  - "Blue sticker = brummix (footstep trail), 4 footsteps so far, confirmed by user."
   - "Three active characters; user does not want per-character detail tracked."
 
