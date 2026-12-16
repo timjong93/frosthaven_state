@@ -40,3 +40,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Retired rows clarified by user: row 4 Sunkeeper (Gloomhaven class, lvl 3); rows 6 and 11 coral (Crashing Tide, lvl 5 and 7). Blue star sticker = footsteps trail (brummix?).
 - Confirmed 2026-12-16: 5 walls, total defense 40 (sheet shows 35, out of date); blue sticker = brummix (4 footsteps); craftable/available items 1-40, 51, 60, 62-64, 72-75, 81-119.
 - Section 183.5 (Alchemist upgraded) recorded as read; items 59, 61, 65 are random item blueprints, not yet obtained.
+- Purchasable items recorded: 120-146, 169, 170, 172, 175, 183, 187, 188, 189, 191, 201, 204, 205, 206, 212, 225, 232, 234, 244, 247.
