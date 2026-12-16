@@ -29,3 +29,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Map photo 2026-12-16: completed (green dots) 0,1,2,4B (A/B inferred, card says only "4"),5,9,10,18,28,38,45,46,52,55; crossed out 3 and 29; unplayed revealed card at H6 (27?).
 - Map sheet 2 photo 2026-12-16: completed 112, 114, 115, 116; revealed not played 111, 122, 128, 132, 136.
 - Map sheet 3 photo 2026-12-16: completed 91, 99, 100, 101, 102, 103, 107, 108, 109, 110; revealed not played 90.
+- Map sheet 4 photo 2026-12-16: completed 50, 54, 65-75 (65,66,67,68,69,70,71,72,73,74,75), 77; revealed not played 78. (74 dot placement slightly ambiguous.)
