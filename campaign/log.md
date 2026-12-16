@@ -28,3 +28,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Active party (2026-12-16): drill, prism, shackles. Unlocked: all classes except astral, kelp, shards (correction: shards was a mix-up with prism).
 - Map photo 2026-12-16: completed (green dots) 0,1,2,4B (A/B inferred, card says only "4"),5,9,10,18,28,38,45,46,52,55; crossed out 3 and 29; unplayed revealed card at H6 (27?).
 - Map sheet 2 photo 2026-12-16: completed 112, 114, 115, 116; revealed not played 111, 122, 128, 132, 136.
+- Map sheet 3 photo 2026-12-16: completed 91, 99, 100, 101, 102, 103, 107, 108, 109, 110; revealed not played 90.
