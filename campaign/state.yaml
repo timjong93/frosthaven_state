@@ -85,7 +85,7 @@ scenarios:
     complete: true
 
 sections_read:        # conclusion/event/calendar sections read (drive unlocks, blocks and spoiler boundary)
-  values: ["22.1B", "124.1", "169.3", "135.1", "168.2", "95.4", "29.3", "15.4", "149.5", "146.1B", "156.1", "86.1", "66.2", "122.3", "35.3", "130.3", "194.3", "167.2", "151.3", "142.4", "171.2", "119.3", "81.1", "26.4", "146.4"]   # inferred from unlocked scenarios, confirmed by user 2026-12-16; incomplete (conclusions etc. unknown)
+  values: ["22.1B", "124.1", "169.3", "135.1", "168.2", "95.4", "29.3", "15.4", "149.5", "146.1B", "156.1", "86.1", "66.2", "122.3", "35.3", "130.3", "194.3", "167.2", "151.3", "142.4", "171.2", "119.3", "81.1", "26.4", "146.4", "183.5"]   # inferred from unlocked scenarios, confirmed by user 2026-12-16; incomplete (conclusions etc. unknown)
   complete: false
 
 classes:
@@ -127,7 +127,7 @@ known_content:        # things the user explicitly said they already know (spoil
   other: []
 
 notes:
-  - "Items: only CRAFTABLE items recorded so far (1-40, 51, 60, 62-64, 72-75, 81-119). Purchasable items still to come. 59, 61, 65 (Alchemist L3 items) not in the craftable list; 83-119 include all potions."
+  - "Items: only CRAFTABLE items recorded so far (1-40, 51, 60, 62-64, 72-75, 81-119). Purchasable items still to come. 59, 61, 65 are random item blueprints (shuffled in by section 183.5, Alchemist L3): not craftable until a blueprint is found. 83-119 include all potions."
   - "Photo 2026-12-16: prosperity ~77 checkmarks, level 6, level 7 in progress (~3 left); exact count not recorded."
   - "Town guard perks: first column 3+1+3+3 boxes filled, other columns empty (approx, from photo)."
   - "Soldiers and collective resources are tracked on paper only; do not ask for them."

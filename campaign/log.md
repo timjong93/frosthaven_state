@@ -39,3 +39,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Walls J-N all built per user (sheet defense 35 implies 4: mismatch flagged). Sections recorded as read (user confirmed): 22.1B 124.1 169.3 135.1 168.2 95.4 29.3 15.4 149.5 146.1B 156.1 86.1 66.2 122.3 35.3 130.3 194.3 167.2 151.3 142.4 171.2 119.3 81.1 26.4 146.4.
 - Retired rows clarified by user: row 4 Sunkeeper (Gloomhaven class, lvl 3); rows 6 and 11 coral (Crashing Tide, lvl 5 and 7). Blue star sticker = footsteps trail (brummix?).
 - Confirmed 2026-12-16: 5 walls, total defense 40 (sheet shows 35, out of date); blue sticker = brummix (4 footsteps); craftable/available items 1-40, 51, 60, 62-64, 72-75, 81-119.
+- Section 183.5 (Alchemist upgraded) recorded as read; items 59, 61, 65 are random item blueprints, not yet obtained.
