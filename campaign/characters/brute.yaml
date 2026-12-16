@@ -1,0 +1,26 @@
+# Gloomhaven class (not in the Frosthaven GHS data). Name/player/level not yet given.
+name: null
+player: null
+class:
+  id: brute
+status: active
+level: null
+xp: null
+gold: null
+checkmarks: null
+perks:
+  values: []
+  complete: false
+masteries:
+  values: []
+  complete: false
+resources: {}
+items:
+  values: []
+  complete: false
+personal_quest:
+  id: null
+  progress: null
+enhancements: []
+notes:
+  - "Joined as 4th player 2026-12-16 (Gloomhaven Brute)."

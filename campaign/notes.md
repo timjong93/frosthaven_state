@@ -1,7 +1,7 @@
 # Campaign notes
 
 ## Players & party
-(who plays which character)
+- 4th player joined 2026-12-16 with the Brute (Gloomhaven class). Name, player, level not yet recorded.
 
 ## House rules
 (none recorded)

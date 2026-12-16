@@ -43,3 +43,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Purchasable items recorded: 120-146, 169, 170, 172, 175, 183, 187, 188, 189, 191, 201, 204, 205, 206, 212, 225, 232, 234, 244, 247.
 - Calendar sections read (user 2026-12-16): 32.3 156.1 183.3 21.4 22.3 95.4 149.5 62.2 (x2) 129.3 138.1 29.3 86.1 135.1 133.1 15.4 184.3 146.1 183.4 114.2 184.1 169.3 176.4 80.4 174.2 66.2 57.3 142.1 152.3. Future: 169.1 (week 55). Cross-check: consistent with map (183.4 gives item 206, in purchasable list).
 - Pets captured: Snow Imp (fh-07), Ruined Machine (fh-09), Lightning Eel (fh-10). Treasures: unknown.
+- 2026-12-16: a 4th player joined, playing the Gloomhaven Brute (characters/brute.yaml, details pending).
