@@ -26,9 +26,10 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Stickers: Firepepper, Friend of the Frostspeakers, Shard Seeker, Into the Forest, Charged Core, coral, plus two unnamed (blue stars, Boneboard-like).
 - 3 active characters; details intentionally not tracked.
 - Active party (2026-12-16): drill, prism, shackles. Unlocked: all classes except astral, kelp, shards (correction: shards was a mix-up with prism).
-- Map photo 2026-12-16: completed (green dots) 0,1,2,4B (A/B inferred, card says only "4"),5,9,10,18,28,38,45,46,52,55; crossed out 3 and 29; unplayed revealed card at H6 (27?).
+- Map photo 2026-12-16: completed (green dots) 0,1,2,4B (A/B inferred, card says only "4"),5,9,10,18,28,38,45,46,52,55; crossed out 3 and 29; unplayed revealed card at H6 (17 Haunted Vault; first misread as 27).
 - Map sheet 2 photo 2026-12-16: completed 112, 114, 115, 116; revealed not played 111, 122, 128, 132, 136.
 - Map sheet 3 photo 2026-12-16: completed 91, 99, 100, 101, 102, 103, 107, 108, 109, 110; revealed not played 90.
 - Map sheet 4 photo 2026-12-16: completed 50, 54, 65-75 (65,66,67,68,69,70,71,72,73,74,75), 77; revealed not played 78. (74 recorded as 74B, inferred: 74A needs sticker friend-of-the-fish-king; dot placement slightly ambiguous.)
 - Map sheet 5 photo 2026-12-16: completed 7,8,13,14,15,16,21,22,23,24,26,32,33,34,36,42,44,58 (36 and 44 have a darker green dot); crossed out 25, 37, 59; revealed not played 20.
 - 60 recorded as unlocked (confirmed by user; full requirements not yet met). Dark-green dots (36, 44, 116) confirmed completed.
+- Correction: card at H6 is 17 (Haunted Vault), not 27. 27 is not unlocked yet.
