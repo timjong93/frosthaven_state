@@ -11,17 +11,17 @@ campaign:
     complete: false
 
 calendar:
-  week: null          # number of weeks already crossed off (0 = before week 1)
-  sections: {}        # week number -> [section numbers written in that calendar box]
+  week: 52            # number of weeks already crossed off (0 = before week 1)
+  sections: {55: ['169.1']}   # week number -> [section numbers written in that calendar box]
   complete: false
 
 outpost:
   prosperity_checkmarks: null
-  prosperity_level: null   # only if checkmarks unknown; fh.py derives level from checkmarks
-  morale: null             # 0-20
-  total_defense: null
+  prosperity_level: 6   # only if checkmarks unknown; fh.py derives level from checkmarks
+  morale: 20               # 0-20
+  total_defense: 35
   soldiers: null
-  inspiration: null
+  inspiration: 5
   town_guard_perk_checkmarks: null
   town_guard_perks:
     values: []
@@ -45,7 +45,7 @@ buildings:            # id -> {level, status: normal|damaged|wrecked}; boat/sled
   complete: false
 
 campaign_stickers:    # e.g. into-the-forest, shard-seeker (repeat an entry when stacked, e.g. coral-shard)
-  values: []
+  values: [firepepper, friend-of-the-frostspeakers, shard-seeker, into-the-forest, charged-core, coral, unfettered-boneboard, blue-stars]  # last two names unconfirmed (photo 2026-12-16)
   complete: false
 
 scenarios:
@@ -67,7 +67,7 @@ classes:
   unlocked:           # non-starting classes by symbol id (snowflake, shards, trap, ...)
     values: []
     complete: false
-  retirements: null   # total retired characters
+  retirements: 11   # total retired characters
 
 items:
   unlocked:           # item numbers available beyond building stock (from rewards/blueprints/designs)
@@ -101,4 +101,10 @@ known_content:        # things the user explicitly said they already know (spoil
   classes: []
   other: []
 
-notes: []
+notes:
+  - "Photo 2026-12-16: prosperity ~77 checkmarks, level 6, level 7 in progress (~3 left); exact count not recorded."
+  - "Soldiers track fully slashed in photo (4/2/2/2 slots) - meaning unconfirmed; handwritten '(-35)' unexplained."
+  - "Town guard perks: first column 3+1+3+3 boxes filled, other columns empty (approx, from photo)."
+  - "Resources: user does not want them tracked."
+  - "Three active characters; user does not want per-character detail tracked."
+

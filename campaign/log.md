@@ -18,3 +18,10 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Outpost phase: event, building operations, construction, ...
 - Character changes: level-ups, perks, retirements, new characters
 -->
+
+### Backfill 2026-12-16 (from campaign sheet photos)
+- Calendar: 52 weeks crossed off (3 rows of 20; row 3 through box 12). Next box week 53 = winter. Handwritten 169.1 in week 55.
+- Outpost: prosperity level 6 (level 7 in progress), morale 20, total defense 35 (15+5+5+5+5), inspiration 5.
+- Retired characters (11): Tim Banner Spear 4; Linde Drifter 5; Martijn Deathwalker 6; Linde Sunkeeper 3; Tim Blinkblade 8; Martijn Clawtamer? 5; Linde Pain Conduit 5; Tim Pyroclast 5; Linde Blinkblade 6; Martijn Trapper 6; Tim ??? 7.
+- Stickers: Firepepper, Friend of the Frostspeakers, Shard Seeker, Into the Forest, Charged Core, coral, plus two unnamed (blue stars, Boneboard-like).
+- 3 active characters; details intentionally not tracked.
