@@ -41,8 +41,28 @@ resources:            # collective (Frosthaven supply); character-owned go in ch
   complete: false
 
 buildings:            # id -> {level, status: normal|damaged|wrecked}; boat/sled/climbing-gear live here too
-  values: {}
-  complete: false
+  values:
+    hunting-lodge: {level: 3, status: normal}
+    mining-camp: {level: 3, status: normal}
+    logging-camp: {level: 2, status: normal}
+    inn: {level: 3, status: normal}
+    garden: {level: 3, status: normal}
+    craftsman: {level: 7, status: normal}
+    alchemist: {level: 3, status: normal}
+    trading-post: {level: 3, status: normal}
+    temple: {level: 2, status: normal}
+    enhancer: {level: 3, status: normal}
+    tavern: {level: 3, status: normal}
+    library: {level: 1, status: normal}
+    workshop: {level: 1, status: normal}
+    carpenter: {level: 1, status: normal}
+    stables: {level: 3, status: normal}
+    town-hall: {level: 3, status: normal}
+    barracks: {level: 4, status: normal}
+    boat: {level: 1, status: normal}
+    sled: {level: 1, status: normal}
+    climbing-gear: {level: 1, status: normal}
+  complete: false   # walls not yet recorded (total defense 35 implies 4 walls)
 
 campaign_stickers:    # e.g. into-the-forest, shard-seeker (repeat an entry when stacked, e.g. coral-shard)
   values: [firepepper, friend-of-the-frostspeakers, shard-seeker, into-the-forest, charged-core, coral, unfettered-boneboard, blue-stars]  # last two names unconfirmed (photo 2026-12-16)
