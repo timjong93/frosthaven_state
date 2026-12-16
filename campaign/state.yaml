@@ -70,7 +70,7 @@ buildings:            # id -> {level, status: normal|damaged|wrecked}; boat/sled
   complete: true    # all 5 walls built per user (2026-12-16); NOTE sheet total defense 35 = 15 + 4 walls -> mismatch with 5 walls (expected 40), to confirm
 
 campaign_stickers:    # e.g. into-the-forest, shard-seeker (repeat an entry when stacked, e.g. coral-shard)
-  values: [firepepper, friend-of-the-frostspeakers, shard-seeker, into-the-forest, charged-core, unfettered-deactivated, coral-shard, coral-shard, coral-shard, coral-shard, coral-shard, blue-stars]  # coral-shard x5 = the 5 scenario rewards (7,14,34,42,54); unfettered-deactivated = reward of 58; blue-stars name/source unknown
+  values: [firepepper, friend-of-the-frostspeakers, shard-seeker, into-the-forest, charged-core, unfettered-deactivated, coral-shard, coral-shard, coral-shard, coral-shard, coral-shard, brummix-trail]  # coral-shard x5 = the 5 scenario rewards (7,14,34,42,54); unfettered-deactivated = reward of 58; brummix-trail = blue footstep sticker (4 steps seen; GHS brummix needs 5), unconfirmed
   complete: false
 
 scenarios:
@@ -131,7 +131,7 @@ notes:
   - "Town guard perks: first column 3+1+3+3 boxes filled, other columns empty (approx, from photo)."
   - "Soldiers and collective resources are tracked on paper only; do not ask for them."
   - "Currently playing (2026-12-16): drill, prism, shackles classes (correction: shards is NOT unlocked)."
-  - "Retired rows 4, 6, 11 per user: Sunkeeper (lvl 3), Clawcrusher (lvl 5), Clawcrusher (lvl 7); these are not class names in GHS data (clawcrusher is a lurker monster) - unresolved."
-  - "Blue 4-star sticker: user says 'trails' (probably Trials); unconfirmed."
+  - "Retired rows (user 2026-12-16): row 4 = Sunkeeper (a Gloomhaven class, level 3); rows 6 and 11 = coral class (Crashing Tide, levels 5 and 7)."
+  - "Blue 4-star sticker = a trail of footsteps (user). Likely campaign sticker brummix (needs 5 steps per GHS data; 4 visible) - unconfirmed."
   - "Three active characters; user does not want per-character detail tracked."
 
