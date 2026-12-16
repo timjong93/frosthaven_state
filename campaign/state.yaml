@@ -65,8 +65,8 @@ sections_read:        # conclusion/event/calendar sections read (drive unlocks, 
 
 classes:
   unlocked:           # non-starting classes by symbol id (snowflake, shards, trap, ...)
-    values: [drill, shards, shackles]
-    complete: false
+    values: [coral, drill, fist, meteor, prism, shackles, snowflake, trap]
+    complete: true
   retirements: 11   # total retired characters
 
 items:
@@ -105,6 +105,6 @@ notes:
   - "Photo 2026-12-16: prosperity ~77 checkmarks, level 6, level 7 in progress (~3 left); exact count not recorded."
   - "Town guard perks: first column 3+1+3+3 boxes filled, other columns empty (approx, from photo)."
   - "Soldiers and collective resources are tracked on paper only; do not ask for them."
-  - "Currently playing (2026-12-16): drill, shards, shackles classes."
+  - "Currently playing (2026-12-16): drill, prism, shackles classes (correction: shards is NOT unlocked)."
   - "Three active characters; user does not want per-character detail tracked."
 

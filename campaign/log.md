@@ -25,4 +25,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Retired characters (11): Tim Banner Spear 4; Linde Drifter 5; Martijn Deathwalker 6; Linde Sunkeeper 3; Tim Blinkblade 8; Martijn Clawtamer? 5; Linde Pain Conduit 5; Tim Pyroclast 5; Linde Blinkblade 6; Martijn Trapper 6; Tim ??? 7.
 - Stickers: Firepepper, Friend of the Frostspeakers, Shard Seeker, Into the Forest, Charged Core, coral, plus two unnamed (blue stars, Boneboard-like).
 - 3 active characters; details intentionally not tracked.
-- Active party (2026-12-16): classes drill, shards, shackles (all unlocked; other unlocked classes, incl. those of retired characters, not yet recorded).
+- Active party (2026-12-16): drill, prism, shackles. Unlocked: all classes except astral, kelp, shards (correction: shards was a mix-up with prism).
