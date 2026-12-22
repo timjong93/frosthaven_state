@@ -45,3 +45,4 @@ weeks, order or rewards. Newest entries at the bottom of each part.
 - Pets captured: Snow Imp (fh-07), Ruined Machine (fh-09), Lightning Eel (fh-10). Treasures: unknown.
 - 2026-12-16: a 4th player joined, playing the Gloomhaven Brute (characters/brute.yaml, details pending).
 - 2026-12-22: Library upgraded to level 2 (user).
+- 2026-12-22: Section 116.3 read (Library L2): scenario 134 and class astral unlocked; road events WR-46 and SR-48 per section data.
