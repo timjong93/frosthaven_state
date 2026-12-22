@@ -53,7 +53,7 @@ buildings:            # id -> {level, status: normal|damaged|wrecked}; boat/sled
     temple: {level: 2, status: normal}
     enhancer: {level: 3, status: normal}
     tavern: {level: 3, status: normal}
-    library: {level: 1, status: normal}
+    library: {level: 2, status: normal}
     workshop: {level: 1, status: normal}
     carpenter: {level: 1, status: normal}
     stables: {level: 3, status: normal}
@@ -130,6 +130,7 @@ notes:
   - "Treasures: unknown, not tracked historically (user 2026-12-16)."
   - "Items: only CRAFTABLE items recorded so far (1-40, 51, 60, 62-64, 72-75, 81-119). Purchasable items recorded 2026-12-16. 59, 61, 65 are random item blueprints (shuffled in by section 183.5, Alchemist L3): not craftable until a blueprint is found. 83-119 include all potions."
   - "Photo 2026-12-16: prosperity ~77 checkmarks, level 6, level 7 in progress (~3 left); exact count not recorded."
+  - "2026-12-22: +1 prosperity checkmark from Library L2 upgrade (~78 now)."
   - "Town guard perks: first column 3+1+3+3 boxes filled, other columns empty (approx, from photo)."
   - "Soldiers and collective resources are tracked on paper only; do not ask for them."
   - "Currently playing (2026-12-16): drill, prism, shackles classes (correction: shards is NOT unlocked)."
